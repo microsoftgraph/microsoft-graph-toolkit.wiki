@@ -1,3 +1,5 @@
+[Issue Triaging](https://github.com/microsoftgraph/microsoft-graph-toolkit/wiki/Issue-Triaging)
+
 Contributing
 * [How to Contribute](https://github.com/microsoftgraph/microsoft-graph-toolkit/wiki/How-to-Contribute)
 * Submitting Bugs and Suggestions
