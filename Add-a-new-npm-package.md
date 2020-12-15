@@ -6,7 +6,7 @@ Let's create a new package step by step.
 
 ### Create the folder
 
-Create a new folder under the `packages` folder. If the packages is a new provider, add it under the `packages/providers` folder. Name the folder according to your package. For example, if the package will be called `@microsoft/mgt-unicorn`, name the folder `unicorn`. 
+Create a new folder under the `packages` folder. If the package is a new provider, add it under the `packages/providers` folder. Name the folder according to your package. For example, if the package will be called `@microsoft/mgt-unicorn`, name the folder `unicorn`. 
 
 ### Create the folder structure
 
@@ -16,13 +16,16 @@ Follow the example of the other packages and structure your folder in a similar 
 
 #### package.json
 
+Ensure the package.json follows the same format as other packages - below is an example of package.json you can use. Feel free to add other dependencies and scripts (but ensure you keep the base scripts included here).
+
 ``` js
 {
   "name": "@microsoft/mgt-unicorn",
   "version": "2.0.0", // doesn't matter the version, but must follow semantic versioning
-  "description": "Clear descriptuin",
+  "description": "Clear description",
   "keywords": [
     "microsoft graph",
+    "microsoft graph toolkit",
     "my tag"
   ],
   "homepage": "https://github.com/microsoftgraph/microsoft-graph-toolkit",
@@ -64,6 +67,8 @@ Follow the example of the other packages and structure your folder in a similar 
 
 #### tsconfig.json
 
+Ensure your tsconfig extends our base tsconfig in the root of the repository. In general, you can just use the below as is.
+
 ```json
 {
   "extends": "../../tsconfig.base.json",
@@ -84,3 +89,16 @@ The readme will be used as the readme on the npm package - make sure it's descri
 #### src folder
 
 Add all of your source in the `src` folder. Ensure you have an `index.ts` file in the root of the `src` folder as the entry point of the package.
+
+### Ensure the package can build
+
+Once the new package is added, run the following scripts in the root of the repository:
+
+1. `yarn`
+1. `yarn build`
+
+Ensure no build errors show up. Navigate to your package folder and ensure the `dist` folder and `js` files have been generated.
+
+### Add the package to the root README
+
+As part of the PR adding the package, ensure the package has also been added to the list of packages in the root README
