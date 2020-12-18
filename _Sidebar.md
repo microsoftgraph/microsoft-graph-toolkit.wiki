@@ -8,3 +8,4 @@ Contributing
 * Source Code Organization
 * Coding Guidelines
 * [Add a new npm package](https://github.com/microsoftgraph/microsoft-graph-toolkit/wiki/Add-a-new-npm-package)
+* [Preview Release Notes](../Preview-Release-Notes)
