@@ -11,12 +11,17 @@ You'll need the following tools:
 
 * [Git](https://git-scm.com/)
 * [Node.JS](https://nodejs.org/en/)
+* [yarn](https://yarnpkg.com/)
 * [VS Code](https://code.visualstudio.com/) (or your favorite code editor)
 
 Install and build all of the dependencies using npm or your favorite package manager:
 
 ```bash
 npm install
+```
+or
+```bash
+yarn
 ```
 
 ## Build and Run 
@@ -35,8 +40,8 @@ Occasionally you will want to merge changes in the upstream repository (the offi
 
 ```bash
 cd microsoft-graph-toolkit
-git checkout master
-git pull https://github.com/microsoftgraph/microsoft-graph-toolkit.git master
+git checkout main
+git pull https://github.com/microsoftgraph/microsoft-graph-toolkit.git main
 ```
 
 Manage any merge conflicts, commit them, and then push them to your fork.
@@ -56,7 +61,7 @@ Occasionally you will want to merge changes in the upstream repository (the offi
 ```bash
 cd microsoft-graph-toolkit
 git fetch
-git merge origin/master
+git merge origin/main
 ```
 
 Manage any merge conflicts, commit them, and then push them to a remote branch.
@@ -70,13 +75,19 @@ Go into the root of the project and install all dependencies:
 
 ```bash
 cd microsoft-graph-toolkit
-npm install
-npm run build
+yarn
+yarn build
 ```
 
-### NPM Scripts
+### Scripts
+**To start the project**
+1. Simply run `yarn start`
+2. Navigate to http://localhost:3000/
+3. Update `index.html` in the root directory for desired HTML page
 
-[TODO]
+**To run storybook**
+1. `yarn storybook:dev`
+2. `yarn storybook`
 
 ### Debugging
 
