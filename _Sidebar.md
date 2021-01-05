@@ -4,7 +4,7 @@ Contributing
 * [How to Contribute](https://github.com/microsoftgraph/microsoft-graph-toolkit/wiki/How-to-Contribute)
 * Submitting Bugs and Suggestions
 * New Component Development Process
-* Storybook
+* [Storybook](https://github.com/microsoftgraph/microsoft-graph-toolkit/wiki/Storybook)
 * Source Code Organization
 * Coding Guidelines
 * [Add a new npm package](https://github.com/microsoftgraph/microsoft-graph-toolkit/wiki/Add-a-new-npm-package)
