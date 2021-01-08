@@ -13,5 +13,5 @@ Project Management
 
 Resources
 * [Blogs](https://github.com/microsoftgraph/microsoft-graph-toolkit/wiki/Blogs)
-* [Samples]
+* [Samples](https://github.com/microsoftgraph/microsoft-graph-toolkit/wiki/Samples)
 * [Recordings]
