@@ -12,5 +12,6 @@ Project Management
 * [Issue Triaging](https://github.com/microsoftgraph/microsoft-graph-toolkit/wiki/Issue-Triaging)
 
 Resources
-* [Blogs]
+* [Blogs](https://github.com/microsoftgraph/microsoft-graph-toolkit/wiki/Blogs)
 * [Samples]
+* [Recordings]
