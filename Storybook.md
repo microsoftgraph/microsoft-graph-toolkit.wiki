@@ -23,7 +23,16 @@ The docs section provides all available attributes, properties, and events to ea
 ## Writing stories
 All component stories live in `./stories/components` directory.
 
-Each component's stories are defined in a story file. For example, `mgt-agenda` component has corresponding `agenda.stories.js` in the stories directory. Generally, we use stories to showcase unique functionalities or configurations. These stories serve as mini samples ready to be copied and utilized by others.
+Each component's stories are defined in a story file. For example, `mgt-agenda` component has corresponding `agenda.stories.js` in the stories directory. Generally, we use stories to showcase unique functionalities or configurations. These stories serve as mini samples ready to be copied and utilized by others. When you create new features for mgt components, we recommend adding a story so the use case can be easily viewed by the community.
+
+If you would like to learn more about writing stories, you can read about it [here](https://storybook.js.org/docs/react/writing-stories/introduction).
 
 ## Run storybook locally
-
+1. Run storybook development command to generate a custom-element.json file in order to build the static playground site.
+```bash
+yarn storybook:dev
+```
+2. Run storybook
+```bash
+yarn storybook
+```
