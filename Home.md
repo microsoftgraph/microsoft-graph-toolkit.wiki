@@ -23,7 +23,6 @@ Keep reading to get setup for contributing code to the Microsoft Graph Toolkit!
 * [Git workflow](#Git-workflow)
 * [Submitting a pull request and participating in code review](#Submitting-a-pull-request-and-participating-in-code-review)
 * [Quality assurance for new features](#Quality-assurance-for-new-features)
-* [Accessibility Guidelines](#Accessibility-Guidelines)
 
 For more advanced topic, see the nav bar on the right.
 
