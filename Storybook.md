@@ -10,6 +10,7 @@ Microsoft Graph Toolkit playground utilizes a well-supported open source communi
 This script will launch storybook, the local version of mgt.dev. It will also watch for any changes to the source files and reload the story as you are working. 
 
 ## Storybook UI
+![Microsoft Graph Toolkit playground UI](https://github.com/microsoftgraph/microsoft-graph-toolkit/blob/wiki/storybook-ui.png)
 ### Left nav
 Left navigation bar provides a list of stories. In the 'components' section are stories of each components that describe all the "interesting" states a component can support. The 'samples' section contains stories that are combinations of multiple components, or meaningful setups that do not pertain to only one component.
 
