@@ -4,6 +4,7 @@
 * [Storybook and writing stories](./Storybook)
 * Source Code Organization
 * Coding Guidelines
+* [Working with Components](./Components.md)
 * [Create a new package](./Add-a-new-npm-package)
 * [Preview Release Notes](./Preview-Release-Notes)
 

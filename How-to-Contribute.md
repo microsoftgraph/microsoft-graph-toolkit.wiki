@@ -49,11 +49,14 @@ Manage any merge conflicts, commit them, and then push them to a remote branch.
 git push -u origin nmetulev/my-branch
 ```
 
-### Linting
+
+
+
+<!-- ### Linting
 
 ### Prettier
 
-### LitElement
+### LitElement -->
 
 
 

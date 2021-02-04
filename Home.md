@@ -6,6 +6,9 @@ Please refer to the sidebar (on the right) for details on Contributing.
 
 If you are looking for more information on using Microsoft Graph Toolkit, please visit our [Documentation](https://aka.ms/mgt-docs) and [Component Playground](https://mgt.dev)!
 
+## Code of Conduct
+
+This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additional questions or comments.
 ## Contributing to Microsoft Graph Toolkit
 
 There are many ways to contribute to the Microsoft Graph Toolkit project: logging bugs, submitting pull requests, reporting issues, and creating suggestions.
@@ -16,7 +19,11 @@ Keep reading to get setup for contributing code to the Microsoft Graph Toolkit!
 
 * [Setup the development environment](#Setup-the-development-environment)
 * [Clone and build the project](#Clone-and-build-the-project)
-* [Developing](#Developing)
+* [Develop](#Developing)
+* [Git workflow](#Git-workflow)
+* [Submitting a pull request and participating in code review](#Submitting-a-pull-request-and-participating-in-code-review)
+* [Quality assurance for new features](#Quality-assurance-for-new-features)
+* [Accessibility Guidelines](#Accessibility-Guidelines)
 
 For more advanced topic, see the nav bar on the right.
 
@@ -101,3 +108,36 @@ Each samples contains a readme with instructions on how to run it. In most cases
 
 > yarn start
 ```
+
+## Git workflow
+
+The Microsoft Graph Toolkit uses the [GitHub flow](https://guides.github.com/introduction/flow/) where most development happens directly on the `main` branch. The `main` branch should always be in a healthy state which is ready for release.
+
+If your change is complex, please clean up the branch history before submitting a pull request.
+You can use [git rebase](https://docs.microsoft.com/en-us/azure/devops/repos/git/rebase#squash-local-commits) to group your changes into a small number of commits which we can review one at a time.
+
+When completing a pull request, we will generally squash your changes into a single commit. Please let us know if your pull request needs to be merged as separate commits.
+
+## Submitting a pull request and participating in code review
+
+Writing a good description for your pull request is crucial to help reviewers and future maintainers understand your change. Make sure to complete the pull request template to avoid delays. More detail is better.
+
+- [Link the issue you're addressing in the pull request](https://github.com/blog/957-introducing-issue-mentions). Each pull request must be linked to an issue.
+- Describe _why_ the change is being made and _why_ you've chosen a particular solution.
+- Describe any manual testing you performed to validate your change.
+- Ensure the appropriate tests and [documentation](https://github.com/microsoftgraph/microsoft-graph-docs/tree/main/concepts/toolkit) have been added
+
+Please submit one pull request per issue. Large pull requests which have unrelated changes can be difficult to review.
+
+After submitting a pull request, core members of the project will review your code.
+
+Often, multiple iterations will be needed to responding to feedback from reviewers.
+
+## Quality assurance for new features
+
+We encourage developers to follow the following guidance when submitting new features:
+
+1. Ensure the code is properly documented following the [jsdoc](https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html) syntax
+1. Update the [documentation](https://github.com/microsoftgraph/microsoft-graph-docs/tree/main/concepts/toolkit) when necessary
+1. Follow the [accessibility guidance](https://developer.mozilla.org/en-US/docs/Web/Accessibility) for web development
+
