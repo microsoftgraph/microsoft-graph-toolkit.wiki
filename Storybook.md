@@ -1,6 +1,6 @@
 # Storybook - The component playground (mgt.dev)
 
-Microsoft Graph Toolkit utilizes a well-supported open source community project [Storybook](https://storybook.js.org/) to showcase components and examples.
+Microsoft Graph Toolkit playground utilizes a well-supported open source community project [Storybook](https://storybook.js.org/) to showcase components and examples.
 
 ## Storybook UI
 ![Microsoft Graph Toolkit playground UI](https://github.com/microsoftgraph/microsoft-graph-toolkit/blob/wiki/storybook-ui.png)
