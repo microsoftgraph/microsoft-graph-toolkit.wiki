@@ -70,7 +70,7 @@ Before cloning the repository, make sure you've installed the following prerequi
 
 ## Developing
 
-There are two ways to "run" the project and test your changes. Both have pros and cons and you might find using them both as you are developing and testing changes.
+There are several ways to "run" the project and test your changes. All have pros and cons and you might find using a combination of these as you are developing and testing changes.
 
 ### 1. `yarn start`
 
@@ -78,9 +78,9 @@ There are two ways to "run" the project and test your changes. Both have pros an
 > yarn start
 ``` 
 
-The main start script will spin up a basic web server and open the browser pointing to the `index.html` in the root of the repo. This script also will start up the typescript compiler in watch mode which will reload the page as you are changing the code. 
+The main start script will spin up a basic web server and open the browser pointing to the *index.html* in the root of the repo. This script also will start up the typescript compiler in watch mode which will reload the page as you are changing the code.
 
-Feel free to make changes to the index.html page as you are working, but please **DO NOT** check in any index.html changes in your PR as this would cause a lot of merge conflicts and would make `index.html` unusable for everyone. Because of this, we recommend using the `start:storybook` script below and writing stories that you can use for testing.
+While you can use *index.html* while developing, please **DO NOT** commit changes to this file in your PR as this would make the file unusable for everyone. Because of this, we recommend using the `start:storybook` script and writing stories that you can use for testing and commit alongside your PR.
 
 ### 2. `yarn start:storybook` (RECOMMENDED)
 
@@ -89,3 +89,15 @@ Feel free to make changes to the index.html page as you are working, but please 
 ```
 
 This script will launch storybook, the local version of mgt.dev. It will also watch for any changes to the source files and reload the story as you are working. See [Storybook](./Storybook.md) for how to use storybook for development.
+
+### 3. Running samples
+
+The repository also contains several samples in the samples folder that make it easier to developer and test specific features. For example, the *react-app* sample is useful when working on the `@microsoft/mgt-react` package.
+
+Each samples contains a readme with instructions on how to run it. In most cases, you will be able to navigate to the folder and run `start`. For example:
+
+```bash
+> cd ./samples/react-app
+
+> yarn start
+```
