@@ -1,5 +1,3 @@
-# Preview Packages
-
 Whenever a bug is fixed, or a new feature is added to the `main` branch, new preview packages are published automatically to npm. These packages can be used to test out new features before they are available as part of the next release of the toolkit. 
 
 All packages are listed in our README page at the root of the repo.

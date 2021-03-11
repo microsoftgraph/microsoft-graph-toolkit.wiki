@@ -1,69 +1,80 @@
-# Components
+All Microsoft Graph Toolkit components are [Web Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components). Because Web Components are a set of web standards supported by all major web browsers out of the box, the toolkit components have the benefit of being framework agnostic and work in any web app out of the box, regardless of what web framework is used.
 
-## Accessibility Guidelines
+The toolkit components are built on top of [lit-element](https://lit-element.polymer-project.org/guide/start). If you are contributing to the toolkit, we recommend you read through the getting started guide for lit-element to get familiar with the basics of creating Web Components.
 
-New features and components should follow the following accessibility implementation guidelines:
+## The Base Component
 
-(for ease of use)
-1. Visit the following location: https://accessibilityinsights.io/en/
-2. Install the extension, and test
+To simplify and unify common business logic for all mgt components, all components extend the `MgtBaseComponent` abstract class. This class extends LitElement and handles all of the magic of talking to the authentication providers and it exposes additional lifecycle methods the components can implement.
 
-**required**:
-- [ ] `aria-label` | *string*: "Login Button", "Megan Bowen" | - meaningful text should have identifiable labels for screen readers
-  
-*example (mgt-login):*
+### `loadState`
 
-```html
-    <button 
-        class="popup-command"
-        @click=${this.logout} 
-        aria-label="Sign Out">       
-        Sign Out
-    </button>
-```
+This method is called whenever a provider state changes. This method should be implemented in your class and used to fetch initial Microsoft Graph state - this method is where most of your Microsoft Graph calls will happen. Ex:
 
-- [ ] `tab-index/focus` | *string*: "0", "-1" | - components that are interactive or display information should be **visibilly** navigatable by `tab` key control. Additional information in the aria label should be displayed when this feature is used.
-
-*example (mgt-people):*
-
-```html
-<mgt-person tabindex="0" ></mgt-person>
-```
-```css
-mgt-person:focus{
-    border-color: blue;
+```ts
+protected async loadState() {
+    const provider = Providers.globalProvider;
+    if (provider && provider.state === ProviderState.SignedIn) {
+        // call graph and setup your state
+    }
 }
 ```
 
-- [ ] `alt` | *string*: "person icon" | - any `<img>` tag should contain `alt` text as well
+### `clearState`
 
-*example (mgt-person):*
+This method is called whenever a user logs out. This method should be implemented in your class and used to clear any user data/state. Ex 
 
-```html
-    <img
-        title=${this.personDetails.displayName}
-        aria-label=${this.personDetails.displayName}
-        alt=${this.personDetails.displayName}
-        src=${this.personDetails.image as string}
-    />
+```ts
+protected clearState(): void {
+    this.data = null;
+}
 ```
 
-## Creating a new component (quick start)
+### `requestStateUpdate(force: boolean)`
+Call this method whenever you need to reload the Microsoft Graph state based on a property change. This method should be called instead of calling `loadState` directly because `requestStateUpdate` batches multiple requests and ensures the `loadState` method is not called multiple times. This method is mostly used in property setters. 
 
-The best way to get started with a new component is to use our snippets for scaffolding:
+For example, here is how it's used in the person component whenever the `userId` is changed:
 
-> Note: The steps below assume you are using Visual Studio Code and you've installed all the recommended extensions.
+```ts
+@property({
+    attribute: 'user-id'
+})
+public get userId(): string {
+    return this._userId;
+}
+public set userId(value: string) {
+    if (value === this._userId) {
+        return;
+    }
 
-1. Chose a name for your component. The component must be prefixed with `mgt`. For example `mgt-component`
+    this._userId = value;
+    this.personDetails = null;
+    this.requestStateUpdate();
+}
+```
 
-1. Create a new folder for your new component under `src` \ `components` and name it with the name of your component.
+### `fireCustomEvent(eventName: string, detail: any)`
 
-1. Create a new typescript file in your new folder with the same name. Ex: `mgt-component.ts`
+Use this method to fire any events from your components. Use the `detail` parameter to pass data through the event. Ex:
 
-1. Open the file and use the `mgtnew` snippet to scaffold the new component.
+```ts
+this.fireCustomEvent('eventClick', { event: clickedEvent });
+```
 
-    > To use a snippet, start typing the name of the snippet (`mgtnew`) and press `tab`
+Make sure to document the event in the jsdoc above your class. Ex:
 
-1. Tab through the generated code to set the name of your component. 
+```ts
+/**
+ * ...
+ * @fires eventClick - Fired when user clicks an event
+ * ...
+```
 
-1. Add your code!
+## React components
+
+The toolkit auto-generates a React component by wrapping your web component and parsing its source. There are few things you should consider when building your component.
+
+1. Properly document all methods and properties. Be specific with types.
+1. When documenting MicrosoftGraph and MicrosoftGraphBeta types, use the format `MicrosoftGraph.User` or `MicrosoftGraphBeta.Presence`. This allows the generator to know what types to export from what package.
+1. Document any events using the `@fires` jsdoc at the top of the class
+
+The React components are generated whenever the toolkit is built using `yarn build`. 
