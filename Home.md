@@ -11,11 +11,9 @@ If you are looking for more information on using Microsoft Graph Toolkit, please
 This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additional questions or comments.
 ## Contributing to Microsoft Graph Toolkit
 
-There are many ways to contribute to the Microsoft Graph Toolkit project: logging bugs, submitting pull requests, reporting issues, and creating suggestions.
+If you are not sure how you can contribute to the toolkit, start with our issues. Issues labeled [help wanted](https://github.com/microsoftgraph/microsoft-graph-toolkit/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22) are good issues to submit a PR for. Issues labeled [good first issue](https://github.com/microsoftgraph/microsoft-graph-toolkit/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) are great candidates to pick up if you are in the code for the first time. If you are contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue.
 
-After cloning and building the repo, check out the issues list. Issues labeled [help wanted](https://github.com/microsoftgraph/microsoft-graph-toolkit/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22) are good issues to submit a PR for. Issues labeled [good first issue](https://github.com/microsoftgraph/microsoft-graph-toolkit/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) are great candidates to pick up if you are in the code for the first time. If you are contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue.
-
-Keep reading to get setup for contributing code to the Microsoft Graph Toolkit!
+Once you are ready to do your first contribution, follow these steps to get setup for contributing code to the Microsoft Graph Toolkit!
 
 * [Setup the development environment](#Setup-the-development-environment)
 * [Clone and build the project](#Clone-and-build-the-project)
@@ -42,7 +40,7 @@ Before cloning the repository, make sure you've installed the following prerequi
 
 1. [yarn](https://yarnpkg.com/)
 
-  in your favorite shell, run `npm install -g yarn`
+    in your favorite shell, run `npm install -g yarn`
 
 ### Recommended
 * [VS Code](https://code.visualstudio.com/) (or your favorite code editor)
@@ -84,11 +82,11 @@ There are several ways to "run" the project and test your changes. All have pros
 > yarn start
 ``` 
 
-The main start script will spin up a basic web server and open the browser pointing to the *index.html* in the root of the repo. This script also will start up the typescript compiler in watch mode which will reload the page as you are changing the code.
+The main start script will spin up a basic web server and open the browser pointing to the *index.html* in the root of the repo. This script will also start up the typescript compiler in watch mode which will reload the page as you are changing the code.
 
-While you can use *index.html* while developing, please **DO NOT** commit changes to this file in your PR as this would make the file unusable for everyone. Because of this, we recommend using the `start:storybook` script and writing stories that you can use for testing and commit alongside your PR.
+You can use *index.html* while developing and this is, for most scenarios, the fastest way to see your changes. However, please **DO NOT** commit any changes to this file unless you've already discussed this with the maintainers. We'd like to keep the *index.html* file simple and clean which makes it easier to use for debugging.
 
-### 2. `yarn start:storybook` (RECOMMENDED)
+### 2. `yarn start:storybook`
 
 ```bash
 > yarn start:storybook
@@ -110,7 +108,7 @@ Each samples contains a readme with instructions on how to run it. In most cases
 
 ## Git workflow
 
-The Microsoft Graph Toolkit uses the [GitHub flow](https://guides.github.com/introduction/flow/) where most development happens directly on the `main` branch. The `main` branch should always be in a healthy state which is ready for release.
+The Microsoft Graph Toolkit uses the [GitHub flow](https://guides.github.com/introduction/flow/) where most development happens directly on the `main` branch. The `main` branch should always be in a healthy state which is ready for release. In general, you will use the `main` branch as the base for your Pull Requests unless a maintainer has specified a different branch. 
 
 If your change is complex, please clean up the branch history before submitting a pull request.
 You can use [git rebase](https://docs.microsoft.com/en-us/azure/devops/repos/git/rebase#squash-local-commits) to group your changes into a small number of commits which we can review one at a time.
@@ -124,7 +122,8 @@ Writing a good description for your pull request is crucial to help reviewers an
 - [Link the issue you're addressing in the pull request](https://github.com/blog/957-introducing-issue-mentions). Each pull request must be linked to an issue.
 - Describe _why_ the change is being made and _why_ you've chosen a particular solution.
 - Describe any manual testing you performed to validate your change.
-- Ensure the appropriate tests and [documentation](https://github.com/microsoftgraph/microsoft-graph-docs/tree/main/concepts/toolkit) have been added
+- Ensure the appropriate [documentation](./Documentation.md) has been added and linked to the Pull Request
+- Write [stories](./Storybook#writing-stories) to demonstrate and help test your changes. The stories will be part of [mgt.dev](https://mgt.dev)
 
 Please submit one pull request per issue. Large pull requests which have unrelated changes can be difficult to review.
 
@@ -134,9 +133,13 @@ Often, multiple iterations will be needed to responding to feedback from reviewe
 
 ## Quality assurance for new features
 
-We encourage developers to follow the following guidance when submitting new features:
+When submitting a new Pull Request, we will be looking for the following items and may ask you to complete them before we can do a full review:
 
-1. Ensure the code is properly documented following the [jsdoc](https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html) syntax
-1. Update the [documentation](https://github.com/microsoftgraph/microsoft-graph-docs/tree/main/concepts/toolkit) when necessary
+1. Run `yarn build` locally to make sure the build will not fail and any autogenerated code has been committed
+1. Write [stories](./Storybook#writing-stories) to demonstrate and help test your changes. Verify your changes have not broken any existing stories
+1. Test your feature in at least two browsers (Edge + 1 non-Chromium based browser)
+1. Ensure the code is properly documented following the [jsdoc](https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html) syntax. We expect all public APIs to be fully documented
+1. Update the [documentation](./Documentation.md) when necessary and link a documentation PR
 1. Follow the [accessibility guidance](https://developer.mozilla.org/en-US/docs/Web/Accessibility) for web development
+1. If introducing breaking changes, make sure to document those and describe why they are necessary. Keep in mind, any breaking changes will delay your feature until the next major release.
 
