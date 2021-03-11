@@ -1,10 +1,10 @@
 [Contributing](./Home)
 * [How to Contribute](./How-to-Contribute)
 * [Storybook and writing stories](./Storybook)
-* [Writing documentation](./Documentation.md)
-* [Working with Components](./Components.md)
+* [Writing documentation](./Documentation)
+* [Working with Components](./Components)
 * [Create a new package](./Add-a-new-npm-package)
-* [Using the preview packages](./PreviewPackages.md)
+* [Using the preview packages](./PreviewPackages)
 
 Resources
 * [Blogs](https://github.com/microsoftgraph/microsoft-graph-toolkit/wiki/Blogs)

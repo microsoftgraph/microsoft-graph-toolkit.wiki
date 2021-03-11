@@ -92,7 +92,7 @@ You can use *index.html* while developing and this is, for most scenarios, the f
 > yarn start:storybook
 ```
 
-This script will launch storybook, the local version of mgt.dev. It will also watch for any changes to the source files and reload the story as you are working. See [Storybook](./Storybook.md) for how to use storybook for development.
+This script will launch storybook, the local version of mgt.dev. It will also watch for any changes to the source files and reload the story as you are working. See [Storybook](./Storybook) for how to use storybook for development.
 
 ### 3. Running samples
 
@@ -122,7 +122,7 @@ Writing a good description for your pull request is crucial to help reviewers an
 - [Link the issue you're addressing in the pull request](https://github.com/blog/957-introducing-issue-mentions). Each pull request must be linked to an issue.
 - Describe _why_ the change is being made and _why_ you've chosen a particular solution.
 - Describe any manual testing you performed to validate your change.
-- Ensure the appropriate [documentation](./Documentation.md) has been added and linked to the Pull Request
+- Ensure the appropriate [documentation](./Documentation) has been added and linked to the Pull Request
 - Write [stories](./Storybook#writing-stories) to demonstrate and help test your changes. The stories will be part of [mgt.dev](https://mgt.dev)
 
 Please submit one pull request per issue. Large pull requests which have unrelated changes can be difficult to review.
@@ -139,7 +139,7 @@ When submitting a new Pull Request, we will be looking for the following items a
 1. Write [stories](./Storybook#writing-stories) to demonstrate and help test your changes. Verify your changes have not broken any existing stories
 1. Test your feature in at least two browsers (Edge + 1 non-Chromium based browser)
 1. Ensure the code is properly documented following the [jsdoc](https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html) syntax. We expect all public APIs to be fully documented
-1. Update the [documentation](./Documentation.md) when necessary and link a documentation PR
+1. Update the [documentation](./Documentation) when necessary and link a documentation PR
 1. Follow the [accessibility guidance](https://developer.mozilla.org/en-US/docs/Web/Accessibility) for web development
 1. If introducing breaking changes, make sure to document those and describe why they are necessary. Keep in mind, any breaking changes will delay your feature until the next major release.
 
