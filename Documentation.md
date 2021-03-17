@@ -35,8 +35,8 @@ This repository contains the documentation for all Microsoft Graph documentation
 
 ## What branch should I target?
 
-### `master`
-The `master` branch contains the source for the documentation you see on docs.microsoft.com. If you are updating the documentation for features that have already been released in the toolkit, base your changes from the `master` branch. Your changes should be live withing 24 hours after the PR has been merged.
+### `main`
+The `main` branch contains the source for the documentation you see on docs.microsoft.com. If you are updating the documentation for features that have already been released in the toolkit, base your changes from the `main` branch. Your changes should be live within 24 hours after the PR has been merged.
 
 ### `mgt/next`
 The `mgt/next` branch is  our work-in-progress branch for documentation that will be published alongside the next toolkit release. If you are documenting a new feature, create your Pull Request against the `mgt/next` branch. Your changes will be published when the next release of the toolkit has been released.
