@@ -40,7 +40,7 @@ export class MgtLogin extends MgtTemplatedComponent {
 
 ```
 
-3. Finally, you must and declare the specific string:
+3. Finally, you must declare the specific string:
 
 ```ts
 //~src/components/mgt-login/mgt-login.ts
