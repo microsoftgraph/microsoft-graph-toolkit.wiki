@@ -4,6 +4,7 @@
 * [Using the preview packages](./Use-the-preview-packages)
 * [Storybook and writing stories](./Storybook)
 * [Accessibility in components](./Accessibility-in-components)
+* [Customize Components](./Customize)
 * [Create a new package](./Add-a-new-npm-package)
 
 Resources
