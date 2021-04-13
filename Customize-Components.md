@@ -40,7 +40,7 @@ import { strings } from './strings';
 _TIPS:_
 
 * Be sure to check placeholders, they also need to be localized
-* Please (document)[https://docs.microsoft.com/en-us/graph/toolkit/customize-components/localization#strings] any new strings to be localized
+* Please [document](https://docs.microsoft.com/en-us/graph/toolkit/customize-components/localization#strings) any new strings to be localized
 
 
 ## Right to Left
