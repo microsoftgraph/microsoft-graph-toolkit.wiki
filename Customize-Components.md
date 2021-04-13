@@ -6,6 +6,7 @@ Localizing components enable the developer to designate strings that they wish t
 
 **Requirements:**
 * `strings.ts` file
+*  protected import statement
 *  string declaration in component file
 
 **How to:**
@@ -22,13 +23,27 @@ export const strings = {
 };
 ```
 
-2. Next, inside the component, you must import the strings from that file and declare:
+2. Next, make sure to import the strings from that file:
 
 ```ts
 //~src/components/mgt-login/mgt-login.ts
 
 //import
 import { strings } from './strings';
+
+
+export class MgtLogin extends MgtTemplatedComponent {
+//inside the class
+  protected get strings() {
+    return strings;
+  }
+
+```
+
+3. Finally, you must and declare the specific string:
+
+```ts
+//~src/components/mgt-login/mgt-login.ts
 
 //declare
   <span aria-label="Sign In">
