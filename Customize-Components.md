@@ -2,7 +2,14 @@ The Microsoft Graph Toolkit components support a variety of features to enable t
 
 ## Localization
 
-Localizing components enable the developer to designate strings that they wish to be localized for the user. Each component should have its own `strings.ts` file within the component's respective directory , e.g. mgt-login:
+Localizing components enable the developer to designate strings that they wish to be localized for the user. 
+
+**Requirements:**
+* `strings.ts` file
+*  string declaration in component file
+
+**How to:**
+1. Each component should have its own `strings.ts` file within the component's respective directory , e.g. mgt-login:
 
 [`~packages/mgt-components/src/components/mgt-login/strings.ts`](https://github.com/microsoftgraph/microsoft-graph-toolkit/blob/main/packages/mgt-components/src/components/mgt-login/strings.ts)
 
@@ -15,7 +22,7 @@ export const strings = {
 };
 ```
 
-Next, inside the component, you must import the strings from that file and declare:
+2. Next, inside the component, you must import the strings from that file and declare:
 
 ```ts
 //~src/components/mgt-login/mgt-login.ts
@@ -39,7 +46,11 @@ _TIPS:_
 
 Components are designed to be responsive, however certain languages may require more discreet handling. In this case, you can add additional css which is only rendered dependent upon directionality. 
 
-**dir/direction** 
+**Requirements:**
+* html direction property
+* component css using `[dir='rtl']`selector
+
+**How to:** 
 
 Developers typically declare RTL (right-to-left) implementation through use of dir attribute on the document `html` or `body` tag to rtl:
 ```html
