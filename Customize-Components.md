@@ -46,9 +46,7 @@ Developers typically declare RTL (right-to-left) implementation through use of d
 <body dir="rtl"></body>
 ```
 
-The `BaseComponent` will pick this up and dynamically update the component to use the css selector: 
-
-https://github.com/microsoftgraph/microsoft-graph-toolkit/blob/aaf645841630d04635f3dd6c5dac51d301b020a8/packages/mgt-components/src/components/mgt-login/mgt-login.scss#L124
+The `BaseComponent` will pick this up and dynamically update the component to use the [css selector](https://github.com/microsoftgraph/microsoft-graph-toolkit/blob/aaf645841630d04635f3dd6c5dac51d301b020a8/packages/mgt-components/src/components/mgt-login/mgt-login.scss#L124-L125): 
 
 ```css
 [dir='rtl'] {
