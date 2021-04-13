@@ -36,3 +36,29 @@ _TIPS:_
 
 
 ## Right to Left
+
+Components are designed to be responsive, however certain languages may require more discreet handling. In this case, you can add additional css which is only rendered dependent upon directionality. 
+
+**dir/direction** 
+
+Developers typically declare RTL (right-to-left) implementation through use of dir attribute on the document `html` or `body` tag to rtl:
+```html
+<body dir="rtl"></body>
+```
+
+The `BaseComponent` will pick this up and dynamically update the component to use the css selector: 
+
+https://github.com/microsoftgraph/microsoft-graph-toolkit/blob/aaf645841630d04635f3dd6c5dac51d301b020a8/packages/mgt-components/src/components/mgt-login/mgt-login.scss#L124
+
+```css
+[dir='rtl'] {
+ --popup-padding: 24px 24px 16px 48px;
+}
+```
+
+_TIPS:_
+* check for overflows, often aren't automatically flipped
+* some text might inherit direction
+
+
+
