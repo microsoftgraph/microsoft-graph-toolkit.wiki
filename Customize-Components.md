@@ -15,7 +15,24 @@ export const strings = {
 };
 ```
 
+Next, inside the component, you must import the strings from that file and declare:
 
+```ts
+//~src/components/mgt-login/mgt-login.ts
+
+//import
+import { strings } from './strings';
+
+//declare
+  <span aria-label="Sign In">
+    ${this.strings.signInLinkSubtitle}
+  </span>
+
+```
+
+_TIPS:_
+
+* Be sure to check placeholders, they also need to be localized
 
 
 ## Right to Left
