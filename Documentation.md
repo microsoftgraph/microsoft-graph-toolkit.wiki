@@ -5,7 +5,7 @@ The Microsoft Graph Toolkit documentation is hosted in a separate repository and
 |  |  |
 | - | - |
 | **Documentation** | https://docs.microsoft.com/graph/toolkit/overview |
-| **Documentation Source** | https://github.com/microsoftgraph/microsoft-graph-docs/tree/master/concepts/toolkit |
+| **Documentation Source** | https://github.com/microsoftgraph/microsoft-graph-docs/tree/main/concepts/toolkit |
 
 
 ## Contributing to Microsoft Graph Toolkit docs
