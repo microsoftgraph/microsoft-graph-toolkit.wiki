@@ -6,6 +6,7 @@
 * [Accessibility in components](./Accessibility-in-components)
 * [Customize Components](./Customize-Components)
 * [Create a new package](./Add-a-new-npm-package)
+* [Definition of done](./Definition-of-done)
 
 Resources
 * [Blogs](https://github.com/microsoftgraph/microsoft-graph-toolkit/wiki/Blogs)
