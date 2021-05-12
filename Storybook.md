@@ -39,5 +39,6 @@ Each component, at minimum, should have the following stories:
 * Stories that cover all events
 * Stories that cover all css custom properties
 * Stories that cover all templates
+* Theming
 
 If you would like to learn more about writing stories, you can read about it [here](https://storybook.js.org/docs/react/writing-stories/introduction).
