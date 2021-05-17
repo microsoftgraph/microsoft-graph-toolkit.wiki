@@ -30,15 +30,17 @@ The docs section provides all available attributes, properties, and events to ea
 ## Writing stories
 All component stories live in `./stories/components` directory.
 
-Each component's stories are defined in a story file. For example, `mgt-agenda` component has corresponding `agenda.stories.js` in the stories directory. Generally, we use stories to showcase unique functionalities or configurations. These stories serve as mini samples ready to be copied and utilized by others. When you create new features for mgt components, we recommend adding a story so the use case can be easily viewed by the community.
+Each component's stories are defined in a story file. For example, `mgt-agenda` component has corresponding `agenda.*.js` in the stories directory. Generally, we use stories to showcase unique functionalities or configurations. These stories serve as mini samples ready to be copied and utilized by others. When you create new features for mgt components, we require adding a story so the use case can be easily viewed by the community.
 
 Each component, at minimum, should have the following stories:
 
-* Simple usage
-* Stories that cover all attributes/properties
+* Basic usage
+* Stories that cover all attributes/properties/methods
 * Stories that cover all events
-* Stories that cover all css custom properties
 * Stories that cover all templates
+* Stories that cover all css custom properties
 * Theming
+* RTL (right to left)
+* Localization
 
 If you would like to learn more about writing stories, you can read about it [here](https://storybook.js.org/docs/react/writing-stories/introduction).
