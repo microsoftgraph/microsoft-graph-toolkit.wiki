@@ -34,9 +34,7 @@ Before cloning the repository, make sure you've installed the following prerequi
 
 1. [Node.JS](https://nodejs.org)
 
-    If planning to work on the *@microsoft/mgt-sharepoint* or *@microsoft/mgt-spfx* packages, please use `nodejs v12`.
-
-    Otherwise, you can use `nodejs v12` or `nodejs v14`.
+    `nodejs v12` or `nodejs v14` is supported.
 
 1. [yarn](https://yarnpkg.com/)
 
