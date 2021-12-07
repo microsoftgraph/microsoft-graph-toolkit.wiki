@@ -13,4 +13,4 @@ _Goal is this page is to collect all useful links related to the project managem
 
 | Name         | Issues | 
 |--------------|-----------|
-| Community PRs | https://github.com/microsoftgraph/microsoft-graph-toolkit/pulls?q=is%3Apr+created%3A%3E2021-07-01+label%3Acommunity-contribution |
+| Community PRs | https://github.com/microsoftgraph/microsoft-graph-toolkit/pulls?q=is%3Apr+label%3Acommunity-contribution |
