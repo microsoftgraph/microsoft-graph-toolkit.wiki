@@ -1,4 +1,4 @@
-Whenever a bug is fixed, or a new feature is added to the `main` branch, new preview packages are published automatically to npm. These packages can be used to test out new features before they are available as part of the next release of the toolkit. 
+Whenever a bug is fixed, or a new feature is added to the `main` branch, new preview packages are published automatically to npm. These packages can be used to test out new features before they are available as part of the next release of the toolkit.
 
 All packages are listed in our README page at the root of the repo.
 
@@ -7,7 +7,7 @@ All packages are listed in our README page at the root of the repo.
 To install the latest preview package in your app, run the following command:
 
 ```bash
-> npm install @microsoft/mgt@next
+npm install @microsoft/mgt@next
 ```
 
 Notice the `@next` added as part of the package name. We use this `next` tag to make it easy to install the latest version of the toolkit. However, you can also install the packages with their full version. The preview packages are versioned with the next minor version number and have `preview.<commit_hash>` appended. For example:

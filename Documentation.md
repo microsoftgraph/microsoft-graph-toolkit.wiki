@@ -2,11 +2,10 @@
 
 The Microsoft Graph Toolkit documentation is hosted in a separate repository and managed by the Microsoft Graph docs team. When creating PRs that add functionality to the toolkit, you will also need to add or update the toolkit documentation at the same time. This could be anything from adding a sentence or two in an existing documentation page, or adding an entire new page for larger features.
 
-|  |  |
-| - | - |
-| **Documentation** | https://docs.microsoft.com/graph/toolkit/overview |
+|                          |                                                                                   |
+| ------------------------ | --------------------------------------------------------------------------------- |
+| **Documentation**        | https://docs.microsoft.com/graph/toolkit/overview                                 |
 | **Documentation Source** | https://github.com/microsoftgraph/microsoft-graph-docs/tree/main/concepts/toolkit |
-
 
 ## Contributing to Microsoft Graph Toolkit docs
 
@@ -23,23 +22,22 @@ The toolkit documentation is hosted as part of the larger [Microsoft Graph docum
 This repository contains the documentation for all Microsoft Graph documentation, but the toolkit documentation is found under `concepts\toolkit`. You can open this folder in vscode and make your changes there
 
 ```bash
-> cd .\concepts\toolkit
+cd .\concepts\toolkit
 ```
 
-
-
-
 ```bash
-> code .
+code .
 ```
 
 ## What branch should I target?
 
 ### `main`
+
 The `main` branch contains the source for the documentation you see on docs.microsoft.com. If you are updating the documentation for features that have already been released in the toolkit, base your changes from the `main` branch. Your changes should be live within 24 hours after the PR has been merged.
 
 ### `mgt/next`
-The `mgt/next` branch is  our work-in-progress branch for documentation that will be published alongside the next toolkit release. If you are documenting a new feature, create your Pull Request against the `mgt/next` branch. Your changes will be published when the next release of the toolkit has been released.
+
+The `mgt/next` branch is our work-in-progress branch for documentation that will be published alongside the next toolkit release. If you are documenting a new feature, create your Pull Request against the `mgt/next` branch. Your changes will be published when the next release of the toolkit has been released.
 
 ## Linking PRs across repositories
 
