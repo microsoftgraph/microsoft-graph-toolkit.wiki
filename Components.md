@@ -1,6 +1,6 @@
 All Microsoft Graph Toolkit components are [Web Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components). Because Web Components are a set of web standards supported by all major web browsers out of the box, the toolkit components have the benefit of being framework agnostic and work in any web app out of the box, regardless of what web framework is used.
 
-The toolkit components are built on top of [lit-element](https://lit-element.polymer-project.org/guide/start). If you are contributing to the toolkit, we recommend you read through the getting started guide for lit-element to get familiar with the basics of creating Web Components.
+The toolkit components are built on top of [lit-element](https://lit.dev/docs/). If you are contributing to the toolkit, we recommend you read through the getting started guide for lit-element to get familiar with the basics of creating Web Components.
 
 ## The Base Component
 
@@ -57,15 +57,16 @@ public set userId(value: string) {
 Use this method to fire any events from your components. Use the `detail` parameter to pass data through the event. Ex:
 
 ```ts
-this.fireCustomEvent('eventClick', { event: clickedEvent });
+const data: DetailType = { event: clickedEvent }
+this.fireCustomEvent('eventClick', data);
 ```
 
-Make sure to document the event in the jsdoc above your class. Ex:
+Make sure to document the event in the jsdoc above your class, including the type of any data passed, this ensures that the React wrapper library gets the typings for any event bindings correct. Ex:
 
 ```ts
 /**
  * ...
- * @fires eventClick - Fired when user clicks an event
+ * @fires eventClick - {CustomEvent<DetailType>} Fired when user clicks an event
  * ...
 ```
 

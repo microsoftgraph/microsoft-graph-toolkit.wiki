@@ -1,6 +1,6 @@
 # Welcome
 
-Welcome to the Microsoft Graph Toolkit Wiki. These pages are primarily intended for those who wish to contribute to the project by submitting bug reports, suggesting new features, building extensions, commenting on new ideas, or even by submitting pull requests.
+Welcome to the Microsoft Graph Toolkit Wiki. These pages are primarily intended for those who wish to contribute to the project by submitting bug reports, suggesting new features, building extensions, commenting on new ideas, or even by submitting pull requests. We love community contributions so please do get involved.
 
 Please refer to the sidebar (on the right) for details on Contributing.
 
@@ -24,6 +24,8 @@ Once you are ready to do your first contribution, follow these steps to get setu
 - [Quality assurance for new features](#Quality-assurance-for-new-features)
 
 For more advanced topic, see the nav bar on the right.
+
+If you have a really big idea, it would be best to raise an issue to discuss the idea before jumping straight to writing code.
 
 ## Setup the development environment
 
@@ -134,5 +136,6 @@ When submitting a new Pull Request, we will be looking for the following items a
 1. Test your feature in at least two browsers (Edge + 1 non-Chromium based browser)
 1. Ensure the code is properly documented following the [jsdoc](https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html) syntax. We expect all public APIs to be fully documented
 1. Update the [documentation](./Documentation) when necessary and link a documentation PR
-1. Follow the [accessibility guidance](https://developer.mozilla.org/en-US/docs/Web/Accessibility) for web development
+1. Follow the [accessibility guidance](https://developer.mozilla.org/en-US/docs/Web/Accessibility) for web development, and please refer to our specific [accessibility guidance for component work](./Accessibility-in-components.md)
 1. If introducing breaking changes, make sure to document those and describe why they are necessary. Keep in mind, any breaking changes will delay your feature until the next major release.
+1. Use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) to describe your changes. The git history on this project is used to automate release generation including version increments and updating the changelog.
