@@ -35,11 +35,9 @@ Before cloning the repository, make sure you've installed the following prerequi
 
 1. [Git (latest version)](https://git-scm.com/)
 
-1. [Node.js](https://nodejs.org) (`Node.js 14` or `Node.js 16` are supported)
+1. [Node.js](https://nodejs.org) (`Node.js 18` is supported)
 
-1. [yarn](https://yarnpkg.com/)
-
-   in your favorite shell, run `npm install -g yarn`
+1. [yarn](https://yarnpkg.com/) is used as a package manager, to ensure this works run `corepack enable`
 
 ### Recommended
 
